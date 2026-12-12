@@ -1,0 +1,32 @@
+# Large binary caches, weights, probability maps, and zip bundles (~26 GB)
+*.zip
+*.pth
+*.npz
+*.pyc
+__pycache__/
+
+# Extracted runtime output/cache directories
+NB00/idrid_nb00_cache/
+NB01/nb01_v32_outputs/
+NB02-03/nb02_v35_outputs/
+NB-04/nb04_v35_outputs/
+NB-05/nb05_v35_outputs/
+NB-06/nb06_v35_outputs/
+
+# Journal LaTeX template package
+Download+the+journal+article+template+package+(December+2024+version)/
+
+# Superseded draft notebooks and draft analysis notes
+NB01/NB01_Backbone_Calibration_and_Preprocessing_Ablation_v3_1.ipynb
+NB02-03/NB02_Unified_Capacity_PCGrad_and_Gradient_Conflict_v3_3.ipynb
+NB02-03/nb02-unified-capacity-pcgrad-and-gradient-conflict.ipynb
+NB02-03/nb_02_v3_4_summary_and_technical_analysis.md
+NB-04/nb04_variantB_dual_encoder_v35.ipynb
+NB-07/analisis_nb07_v35_reviewer_q1.md
+NB-08/nb08-final-statistics-figures-latex-v35.ipynb
+NB-08/analisis_nb08_v35_final_publication_summary.md
+
+# OS / Editor artifacts
+.DS_Store
+Thumbs.db
+.ipynb_checkpoints/
